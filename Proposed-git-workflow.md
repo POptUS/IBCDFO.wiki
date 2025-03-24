@@ -1,21 +1,20 @@
-**Jared:** The main design goal for this workflow is to help us ensure that all commits in the `main` branch are fully tested and verified releases.  Therefore, users who choose to use IBCDFO via clone should be able to use within reason any of the commits on `main` for their important research.  We do **not** intend to support a history of releases and, therefore, hope that users will make the sensible decision to always start with the latest commit on `main`.  Users who cannot use the latest commit should contact developers to determine an acceptable workaround.
+The main design goal for this workflow is to help us ensure that all commits in the `main` branch are fully tested and verified releases.  Therefore, users who choose to use IBCDFO via clone should be able to use within reason any of the commits on `main` for their important research.  We do **not** intend to support a history of releases and, therefore, hope that users will make the sensible decision to always start with the latest commit on `main`.  Users who cannot use the latest commit should contact developers to determine an acceptable workaround.
 
 # Main Branch: Production-Ready Code
 
 - Contains thoroughly tested, stable, and optimized code.
 - Receives updates only after extensive testing.
-
-**Jared**: Should we mention that it is protected and only a certain few can alter it?  Are hot fixes directly on `main` allowed (e.g., fixing a bug or updating a GH action version)?
+- The `main` branch will be protected. Only normal releases and hotfixes for critical bugs are allowed to go directly to `main`.
 
 # Develop Branch: Pre-Production Integration
 
-- The `develop` branch serves as the primary branch for ongoing development (**JARED**: for work that has advanced enough that developers believe that it should likely be included in a release).
-- The starting point for new features. (**Jared**: Mentioned below and it seems more appropriate there).
+- The `develop` branch serves as the primary branch for work that has advanced enough that developers believe that it should likely be included in a release.
 - Where new features are tested before `main`
 - Is an "infinite lifetime branch" 
 - Serves as a staging area where code is integrated and refined before being considered for production.
+- The branch will be protected, and should have feature branches used for most issues, including integration/testing/documentation. 
 
-**Jared**: Is this branch protected?  Are people allowed to commit to it directly as part of fixing integration issues?  "being considered for production" implies that some work on the branch might be abandoned.  Is this true?  If so, how will this branch be maintained clean so that abandoned work doesn't end up in `main`?  This could become more of an issue if significant time passes between `develop` being merged into `main`.  Also, if feature branches are based off of `develop` instead of `main`, then they could inadvertently bring abandoned commits into other branches (even if such abandoned commits were cleaned upstream of the feature branch's base).
+**Jared:** Will this branch be maintained clean so that abandoned work doesn't end up in `main`?  This could become more of an issue if significant time passes between `develop` being merged into `main`.  Also, if feature branches are based off of `develop` instead of `main`, then they could inadvertently bring abandoned commits into other branches (even if such abandoned commits were cleaned upstream of the feature branch's base).
 
 # Feature Branch Workflow
 
