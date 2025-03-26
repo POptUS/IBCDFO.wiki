@@ -34,5 +34,5 @@ The `develop` branch is an "infinite lifetime branch" that serves as the primary
 - Merges into `main` must be reviewed and approved by another developer.
   - Review documentation and examples are sufficient, consistent, and correct. 
   - Extra testing is run on the release branch including running optimizations on additional functions and using increased optimization budgets to test tail behavior where many issues arise.
-- All merge commits on `main` should include a tag or version number. We use semantic version numbering.
+- All merge commits on `main` should include a tag or version number. We use [semantic versioning](https://en.wikipedia.org/wiki/Software_versioning#Semantic_versioning).
 - When `main` is updated, update packages on PyPI (and elsewhere) as needed.
