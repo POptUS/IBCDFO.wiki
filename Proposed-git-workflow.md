@@ -27,7 +27,7 @@ The `develop` branch is an "infinite lifetime branch" that serves as the primary
 - Feature branches are subject to review prior to their merging into `develop`
   - All GitHub actions that confirm basic testing and code formatting requirements must be passing
   - Feature branches must include tests covering any new functionality
-  - **JARED**: Acceptable and up-to-date documentation
+  - Acceptable and up-to-date documentation
 - Make PRs early in the development cycle and mark them as drafts. This allows for better discussions of work and captures these discussions.
 
 # Release Procedure
