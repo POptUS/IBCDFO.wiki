@@ -18,9 +18,6 @@ The `develop` branch is an "infinite lifetime branch" that serves as the primary
 - Feature branches are created off of and merged into the `develop` branch.
 - Each branch is focused on a specific idea or feature with names following `feature/<feature-name>`, `bugfix/<bugname>`, `docs/<documentation-change>`, `testing/<testing-name>`
 - Features are developed and tested in isolation on their respective branches.
-- Ideally these should be relatively short lived. Consider breaking larger tasks into smaller tasks, each of which is developed on a separate feature branch.
-
-**JARED**: If `develop` acts as a holding tank of many different lines of work, then I'm not sure if short-lived feature branches into `develop` makes any difference in terms of achieving continuous integration or easing code reviews.
 
 ## Merge into Develop
 
