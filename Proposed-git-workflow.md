@@ -30,11 +30,9 @@ The `develop` branch is an "infinite lifetime branch" that serves as the primary
 # Release Procedure
 
 - Ensure any hotfixes that might be on `main` are pulled into `develop`.
-- A release branch is taken from `develop` to be merged into `main`.
+- The developers responsible for the release will update the contents of `develop` to get it in shape so that the release is made by merging `develop` directly into `main` via PR.
 - Merges into `main` must be reviewed and approved by another developer.
   - Review documentation and examples are sufficient, consistent, and correct. 
   - Extra testing is run on the release branch including running optimizations on additional functions and using increased optimization budgets to test tail behavior where many issues arise.
 - All merge commits on `main` should include a tag or version number. We use semantic version numbering.
 - When `main` is updated, update packages on PyPI (and elsewhere) as needed.
-
-**JARED:** Are we really creating a release branch from `develop` and merging that into `main` or are we just merging `develop` into `main`?   If a release branch, then what is its purpose?
