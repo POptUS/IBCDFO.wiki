@@ -35,6 +35,11 @@ Referencing the git hash of the commit used should be sufficient.
 
 # Release procedure
 When a particular commit on `main` is deemed a release,
+* determine the new version string needed for the release,
+* review all external dependencies and their stated versions to see if they need
+  updating and address on a feature branch
+  * Check `pyproject.toml` including Python version classifiers
+  * `tox.ini`
 * review all documentation associated with the repository including examples to
   determine if any updates still need to be made and address on a feature branch
 * confirm that all actions run on the merge commit passed
