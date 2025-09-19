@@ -62,6 +62,8 @@ package's publication history on PyPI.
 Otherwise,
 * confirm that the action that produces and tests the release's distributions
   passed with no errors or warnings
+* review the log that created the release's distributions and inspect the
+  contents to ensure that they are minimal and include the LICENSE file
 * upload the distributions to the test PyPI server and have various developers
   download the source distribution and universal wheel for manual testing on a
   variety of systems and with different Python versions
