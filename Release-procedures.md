@@ -60,6 +60,10 @@ When a particular commit on `main` is deemed a release,
 * Tag the commit in accord with the above specifications and indicate if the 
   release included changes to MATLAB, Python, or both.
 
+**TODO**
+* Should Sphinx docs only be built for public release of RTD on releases or on every commit on `main`?
+* Should Jupyter book only be built for public release of RTD on releases or on every commit on `main`?
+
 ## Python
 If the changes in the release do **not** include changes to the IBCDFO Python
 package, then no actions are needed.  While users can access and use such
