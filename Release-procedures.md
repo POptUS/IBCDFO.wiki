@@ -35,20 +35,29 @@ Referencing the git hash of the commit used should be sufficient.
 
 # Release procedure
 When a particular commit on `main` is deemed a release,
-* determine the new version string needed for the release,
-* review all external dependencies and their stated versions to see if they need
+* Determine the new version string needed for the release,
+* Review all external dependencies and their stated versions to see if they need
   updating and address on a feature branch
+  * [Python version support](https://devguide.python.org/versions)
+  * [Numpy version support](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table)
+  * [Scipy version support](https://docs.scipy.org/doc/scipy/dev/core-dev/index.html#building-binary-installers)
   * Check `pyproject.toml` including Python version classifiers
   * `tox.ini`
-* review all documentation associated with the repository including examples to
+* Modernize all repository actions in accord with changes to supported versions and updated GH action infrastructure
+  * [Supported action runner images](https://github.com/actions/runner-images)
+* Review all documentation associated with the repository including examples to
   determine if any updates still need to be made and address on a feature branch
-* confirm that all actions run on the merge commit passed
-* perform any review of the action logs deemed necessary based on the changes
+  * Sphinx/RTD User and Developer Guides
+  * Jupyter book examples
+  * Review README including badges for necessary cleaning/updates
+* Confirm continued adherence to all binding requirements (e.g., xSDK)
+* Confirm that all actions run on the proposed commit
+* Perform any review of the action logs deemed necessary based on the changes
   included in the release 
-* perform any review of the artifacts created by the actions deemed necessary
+* Perform any review of the artifacts created by the actions deemed necessary
   based on the changes included in the release
-* perform all MATLAB-specific verifications needed
-* tag the commit in accord with the above specifications and indicate if the 
+* Perform all MATLAB-specific verifications needed
+* Tag the commit in accord with the above specifications and indicate if the 
   release included changes to MATLAB, Python, or both.
 
 ## Python
