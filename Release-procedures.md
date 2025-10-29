@@ -36,6 +36,11 @@ Referencing the git hash of the commit used should be sufficient.
 # Release procedure
 When a particular commit on `main` is deemed a release,
 * Determine the new version string needed for the release,
+* Create a new release issue
+  * Content could be seeded from previous release's issue
+  * All gatekeepers should converge on set of high-level tasks/goals for release
+  * Create an issue for each approved task and add link to issue the release issue
+  * As work proceeds, a link to each PR can be placed next to its associated Issue's link
 * Review all external dependencies and their stated versions to see if they need
   updating and address on a feature branch
   * [Python version support](https://devguide.python.org/versions)
