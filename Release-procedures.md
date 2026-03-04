@@ -54,7 +54,10 @@ When a particular commit on `main` is deemed a release,
   determine if any updates still need to be made and address on a feature branch
   * Sphinx/RTD User and Developer Guides
   * Jupyter book examples
-  * Review README including badges for necessary cleaning/updates
+* Review README including badges for necessary cleaning/updates
+  * New references?
+  * Update citation?
+  * Check links
 * Confirm continued adherence to all binding requirements (e.g., xSDK)
 * Confirm that all actions run on the proposed commit
 * Perform any review of the action logs deemed necessary based on the changes
