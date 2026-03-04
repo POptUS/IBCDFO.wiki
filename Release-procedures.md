@@ -93,4 +93,9 @@ Otherwise,
   Python versions.
 
 ## MATLAB
-**TBD**
+If the changes in the release do **not** include changes to the IBCDFO MATLAB
+code base, then no actions are needed.  Otherwise,
+
+* confirm that the MATLAB test actions are passing
+* Have various developers checkout clean clones of the repository and manually
+  testing on a variety of systems and with different MATLAB versions
