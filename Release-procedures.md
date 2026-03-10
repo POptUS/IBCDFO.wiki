@@ -41,6 +41,8 @@ When a particular commit on `main` is deemed a release,
   * All gatekeepers should converge on set of high-level tasks/goals for release
   * Create an issue for each approved task and add link to issue the release issue
   * As work proceeds, a link to each PR can be placed next to its associated Issue's link
+* Review all git submodules (e.g., `MINQ`) and their stated versions to see if they need
+  updating and address on a feature branch
 * Review all external dependencies and their stated versions to see if they need
   updating and address on a feature branch
   * [Python version support](https://devguide.python.org/versions)
