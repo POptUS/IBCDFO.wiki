@@ -1,5 +1,20 @@
 The main design goal for this workflow is to help us ensure that all commits in the `main` branch are fully tested and verified releases.  Therefore, users who choose to use IBCDFO via clone could use any of the commits on `main` for their important research.  However, we do **not** intend to support previous releases and, therefore, hope that users will always start with the latest commit on `main`.  Users who cannot use the latest commit should contact developers to determine an acceptable workaround.
 
+# git Submodule Updates
+
+- Each git submodule is only to be set to commits on that repository's `main` branch that were the product of rigorous review and testing
+- Updates to git submodules should only occur in dedicated PRs with review and in accord with the following git workflow.
+- All gatekeepers are to be included in that review so that, at the very least, they are aware of the proposed change and can inform other interested parties of all such changes.
+- Possible reviews of such PRs
+  - Look at hash of submodule via the GitHub web interface in both `main` and in the related feature branch to confirm desired change
+  - Review contents of change as seen in GitHub PR interface
+  - Reviewers to
+    - create a new IBCDFO clone and set to latest commit on feature branch,
+    - follow installation instructions to pull down and set all submodules,
+    - confirm correct submodule installation, and
+    - run tox tasks locally.
+  - Review in GitHub action logs that the correct submodule versions are being installed.
+
 # Main Branch: Production-Ready Code
 
 - Contains thoroughly tested, stable, and optimized code.
